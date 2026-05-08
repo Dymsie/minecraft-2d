@@ -1,0 +1,11 @@
+🧱 1. System bloków
+ID → tekstura (to co omawialiśmy)
+
+🌍 2. Chunk logic
+generowanie kilku chunków obok siebie
+
+🎥 3. Kamera / ruch
+przesuwanie świata zamiast gracza
+
+🖱️ 4. Interakcja
+klik → niszczenie bloku
